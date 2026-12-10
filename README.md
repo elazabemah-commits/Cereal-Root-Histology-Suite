@@ -93,7 +93,7 @@ A full illustrated manual is provided:
 
 If you use this software in a publication, please cite:
 
-> Elazab, A. K. (2024). *Cereal Root Histology Suite: an interactive tool for quantitative root anatomy*. University of Concepción.  
+> Elazab A (2026). *Cereal Root Histology Suite: an interactive tool for quantitative root anatomy*. University of Concepción.  
 > Available at: https://github.com/elazabemah-commits/Cereal-Root-Histology-Suite
 
 ---
