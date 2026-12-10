@@ -1,0 +1,32 @@
+Cereal Root Histology Suite
+Copyright (c) 2024 Dr. Abdelhalim Khaled Elazab
+University of Concepción, Chile
+
+ACADEMIC / RESEARCH USE LICENSE
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to use,
+copy, modify, merge, publish and distribute the Software for non-commercial
+academic and research purposes, subject to the following conditions:
+
+1. The above copyright notice and this permission notice shall be included in
+   all copies or substantial portions of the Software.
+
+2. Any publication that uses results generated with this Software shall cite
+   the Software and its author as indicated in the accompanying User Manual
+   and README.
+
+3. Commercial use, sale, or incorporation into proprietary products requires
+   prior written permission from the copyright holder.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Theoretical hydraulic conductivity (Kh) values produced by the Software are
+upper-bound estimates based on the Hagen–Poiseuille equation and should be
+interpreted accordingly.
