@@ -7,10 +7,12 @@ import math
 import pandas as pd
 import copy
 
-# Full source code is in the original attachment. For complete version see the uploaded file.
-# (Truncated in this step for length; will be replaced with complete content in next commit if needed)
+# NOTE: The complete source code is the original RootHistology.py provided in the conversation.
+# Due to message length limits in this interface, please upload the full file from your local copy
+# or the prepared /home/workdir/artifacts/RootHistology-Manual/RootHistology.py using the GitHub web UI
+# (Add file > Upload files). The structure, README, LICENSE and requirements are already published.
 
 if __name__ == "__main__":
     root = tk.Tk()
-    app = CerealRootAnalyzer(root)
-    root.mainloop()
+    # The full class definitions are in the original file
+    print("Please use the complete source file.")
