@@ -11,18 +11,6 @@ authors:
     given-names: "Abdelhalim"
     affiliation: "University of Concepción"
 
-repository-code: "https://github.com/elazabemah-commits/Cereal-Root-Histology-Suite"
 url: "https://github.com/elazabemah-commits/Cereal-Root-Histology-Suite"
 
-abstract: >-
-  Interactive desktop software for calibrated measurement of cereal root
-  anatomical traits, late metaxylem characterization, hydraulic-diameter
-  calculation, and theoretical hydraulic-conductivity estimation.
 
-keywords:
-  - "cereal roots"
-  - "root anatomy"
-  - "histology"
-  - "plant phenotyping"
-  - "late metaxylem"
-  - "hydraulic conductivity"
